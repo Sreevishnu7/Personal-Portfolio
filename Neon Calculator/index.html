@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NeonGlow Calculator</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: linear-gradient(135deg, #1c2526, #2d3e50); /* Subtle dark gradient */
+      min-height: 100vh;
+      padding: 40px 20px;
+      font-family: 'Lato', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      color: #fff;
+    }
+
+    html, body {
+      overflow-x: hidden;
+    }
+
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.8rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 2rem;
+      color: #fff;
+      text-shadow: 0 0 5px rgba(3, 188, 244, 0.5); /* Minimal glow effect */
+      animation: subtleGlow 3s ease-in-out infinite;
+    }
+
+    @keyframes subtleGlow {
+      0%, 100% {
+        text-shadow: 0 0 5px rgba(3, 188, 244, 0.5);
+      }
+      50% {
+        text-shadow: 0 0 10px rgba(3, 188, 244, 0.7);
+      }
+    }
+
+    .container {
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      justify-content: center;
+      max-width: 1200px;
+    }
+
+    .glow-card {
+      background: rgba(255, 255, 255, 0.05); /* Subtle glass effect */
+      padding: 20px;
+      border-radius: 12px;
+      width: 260px;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      backdrop-filter: blur(5px); /* Glassmorphism effect */
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .glow-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 10px rgba(3, 188, 244, 0.3); /* Minimal glow on hover */
+    }
+
+    h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem;
+      margin-bottom: 15px;
+      color: #fff;
+    }
+
+    input {
+      padding: 10px;
+      margin: 8px 0;
+      width: 100%;
+      border: none;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.9);
+      font-family: 'Lato', sans-serif;
+      font-size: 1rem;
+      text-align: center;
+      transition: box-shadow 0.3s ease;
+    }
+
+    input:focus {
+      outline: none;
+      box-shadow: 0 0 8px rgba(3, 188, 244, 0.4); /* Subtle focus glow */
+    }
+
+    button {
+      padding: 10px 20px;
+      background: #03bcf4; /* Bright cyan for buttons */
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-family: 'Playfair Display', serif;
+      font-size: 1rem;
+      font-weight: 700;
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+      letter-spacing: 1px;
+    }
+
+    button:hover {
+      background: #029fd4;
+      box-shadow: 0 0 10px rgba(3, 188, 244, 0.5); /* Minimal glow on hover */
+      transform: translateY(-2px);
+    }
+
+    button:active {
+      transform: translateY(0);
+    }
+
+    p {
+      font-family: 'Lato', sans-serif;
+      font-size: 1rem;
+      margin-top: 10px;
+    }
+
+    /* Media Queries for Responsiveness */
+    @media (max-width: 1024px) {
+      .glow-card {
+        width: 220px;
+        padding: 15px;
+      }
+
+      h2 {
+        font-size: 2.2rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+      }
+
+      .glow-card {
+        width: 90%;
+        max-width: 300px;
+      }
+
+      h2 {
+        font-size: 2rem;
+        letter-spacing: 1.5px;
+      }
+
+      body {
+        padding: 20px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      h2 {
+        font-size: 1.8rem;
+        letter-spacing: 1px;
+      }
+
+      .glow-card {
+        width: 100%;
+        padding: 12px;
+      }
+
+      input, button {
+        font-size: 0.9rem;
+        padding: 8px;
+      }
+
+      h3 {
+        font-size: 1.3rem;
+      }
+
+      p {
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h2>NeonGlow Calculator</h2>
+  
+  <div class="container">
+    <div class="glow-card">
+      <h3>Addition</h3>
+      <input type="number" id="add1" placeholder="Enter Number 1">
+      <input type="number" id="add2" placeholder="Enter Number 2">
+      <button id="addbtn">Add</button>
+      <p>Result: <span id="addResult"></span></p>
+    </div>
+
+    <div class="glow-card">
+      <h3>Subtraction</h3>
+      <input type="number" id="sub1" placeholder="Enter Number 1">
+      <input type="number" id="sub2" placeholder="Enter Number 2">
+      <button id="subbtn">Subtract</button>
+      <p>Result: <span id="subResult"></span></p>
+    </div>
+
+    <div class="glow-card">
+      <h3>Multiplication</h3>
+      <input type="number" id="mul1" placeholder="Enter Number 1">
+      <input type="number" id="mul2" placeholder="Enter Number 2">
+      <button id="mulbtn">Multiply</button>
+      <p>Result: <span id="mulResult"></span></p>
+    </div>
+
+    <div class="glow-card">
+      <h3>Division</h3>
+      <input type="number" id="div1" placeholder="Enter Number 1">
+      <input type="number" id="div2" placeholder="Enter Number 2">
+      <button id="divbtn">Divide</button>
+      <p>Result: <span id="divResult"></span></p>
+    </div>
+  </div>
+
+  <script>
+    // Addition
+    document.getElementById("addbtn").addEventListener("click", () => {
+      const n1 = parseFloat(document.getElementById("add1").value);
+      const n2 = parseFloat(document.getElementById("add2").value);
+      document.getElementById("addResult").textContent = isNaN(n1) || isNaN(n2) ? "Enter valid numbers" : (n1 + n2).toFixed(2);
+    });
+
+    // Subtraction
+    document.getElementById("subbtn").addEventListener("click", () => {
+      const n1 = parseFloat(document.getElementById("sub1").value);
+      const n2 = parseFloat(document.getElementById("sub2").value);
+      document.getElementById("subResult").textContent = isNaN(n1) || isNaN(n2) ? "Enter valid numbers" : (n1 - n2).toFixed(2);
+    });
+
+    // Multiplication
+    document.getElementById("mulbtn").addEventListener("click", () => {
+      const n1 = parseFloat(document.getElementById("mul1").value);
+      const n2 = parseFloat(document.getElementById("mul2").value);
+      document.getElementById("mulResult").textContent = isNaN(n1) || isNaN(n2) ? "Enter valid numbers" : (n1 * n2).toFixed(2);
+    });
+
+    // Division
+    document.getElementById("divbtn").addEventListener("click", () => {
+      const n1 = parseFloat(document.getElementById("div1").value);
+      const n2 = parseFloat(document.getElementById("div2").value);
+      const result = isNaN(n1) || isNaN(n2) ? "Enter valid numbers" : n2 === 0 ? "Cannot divide by zero" : (n1 / n2).toFixed(2);
+      document.getElementById("divResult").textContent = result;
+    });
+  </script>
+</body>
+</html>

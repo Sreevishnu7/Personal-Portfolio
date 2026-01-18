@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sree Vishnu GR - Portfolio</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+
+<body class="light-mode">
+  <!-- Theme Toggle Button -->
+  <button id="modeToggle" class="theme-toggle" aria-label="Toggle light/dark mode">
+    <i class="fa-solid fa-sun"></i>
+  </button>
+
+  <!-- Home -->
+  <div id="home" class="container">
+    <div class="left">
+      <span class="status"><span class="dot"></span> Open to work</span>
+      <h3 class="role">ARTIFICIAL INTELLIGENCE & DATA SCIENCE</h3>
+      <h1 class="name">Sree Vishnu G.R</h1>
+      <div class="contact">
+        <p><i class="fa-solid fa-envelope"></i> <a href="mailto:srevishnu7010@gmail.com">srevishnu7010@gmail.com</a></p>
+        <p><i class="fa-brands fa-linkedin"></i> <a href="https://www.linkedin.com/in/sree-vishnu-gr?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">Sree-Vishnu</a></p>
+        <p><i class="fa-solid fa-location-dot"></i> Thanjavur</p>
+      </div>
+      <a href="resume/Resume.pdf" class="download-btn" download>
+        <i class="fa-solid fa-download"></i> Download CV
+      </a>
+      <div class="nav">
+        <button onclick="scrollToSection('home')" aria-label="Go to Home section"><i class="fa-solid fa-house"></i> Home</button>
+        <button onclick="scrollToSection('summary')" aria-label="Go to Summary section"><i class="fa-solid fa-file-lines"></i> Summary</button>
+        <button onclick="scrollToSection('projects')" aria-label="Go to Projects section"><i class="fa-solid fa-briefcase"></i> Projects</button>
+        <button onclick="scrollToSection('skills')" aria-label="Go to Skills section"><i class="fa-solid fa-screwdriver-wrench"></i> Skills</button>
+        <button onclick="scrollToSection('links')" aria-label="Go to Links section"><i class="fa-solid fa-link"></i> Links</button>
+      </div>
+    </div>
+    <div class="right">
+      <div class="image-overlay"></div>
+      <img src="image/PROFILE.jpg" alt="Sree Vishnu G.R professional Headshot" loading="lazy" />
+    </div>
+  </div>
+
+  <!-- Summary -->
+  <section id="summary" class="summary">
+    <div class="summary-content">
+      <h2><i class="fa-solid fa-user"></i> About Me</h2>
+      <p>
+        Hi everyone! I'm an Artificial Intelligence and Data Science student studying at MIET Engineering College,
+        Trichy, with an overall percentage of <strong>82%</strong>.
+        I'm currently seeking a new role and would truly appreciate your support. If you know of any opportunities or
+        would like to catch up, please feel free to send me a message — I'd love to reconnect.
+        I aim to utilize my academic knowledge to contribute to a company's success while gaining practical experience
+        and developing my professional skills.
+        <span class="hashtag">#OpenToWork</span>
+      </p>
+
+      <h3>What I'm looking for:</h3>
+      <p>
+        <i class="fa-solid fa-briefcase" style="color:#f5a623;"></i>
+        I'm looking for opportunities as a <strong>Web Developer</strong>, <strong>Front-End Developer</strong>, or
+        <strong>Back-End Developer</strong>.
+      </p>
+
+      <!-- Education -->
+      <h3><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+      <div class="education-container">
+        <div class="education-box">
+          <h4>HSC</h4>
+          <p><strong>School:</strong> Star Lions Matric Higher Secondary School</p>
+          <p><strong>Percentage:</strong> 69%</p>
+          <p><strong>Years:</strong> 2021-2022</p>
+        </div>
+        <div class="education-box">
+          <h4>SSLC</h4>
+          <p><strong>School:</strong> Star Lions Matric Higher Secondary School</p>
+          <p><strong>Percentage:</strong> 82%</p>
+          <p><strong>Years:</strong> 2019-2020</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certificates -->
+  <section id="certificates" class="certificates">
+    <h3><i class="fa-solid fa-certificate"></i> Certificates</h3>
+
+    <div class="achievements-grid">
+      <div class="achieve-box" onclick="openModal('image/Certificate (VDart).png')">
+        <img src="image/Certificate (VDart).png" alt="VDart Full Stack Certificate" loading="lazy" />
+        <h4>Full Stack – Web Suite (VDart Academy)</h4>
+        <p>Completed on-the job full-stack training focused on modern web technologies and real-time project workflows.</p>
+      </div>
+
+      <div class="achieve-box" onclick="openModal('image/certificate (DLK).jpg')">
+        <img src="image/certificate (DLK).jpg" alt="DLK Web Design Certificate" loading="lazy" />
+        <h4>Web Design (DLK Technologies)</h4>
+        <p>Completed an internship centered on responsive design, user interface fundamentals, and website layout techniques.</p>
+      </div>
+
+      <div class="achieve-box" onclick="openModal('image/Certificate (Courserea).jpg')">
+        <img src="image/Certificate (Courserea).jpg" alt="Coursera WordPress Certificate" loading="lazy" />
+        <h4>WordPress Website (Coursera)</h4>
+        <p>Built and deployed a WordPress-based website, gaining experience in customization, plugins, and content management.</p>
+      </div>
+
+      <div class="achieve-box" onclick="openModal('image/Certificate (HCL).jpg')">
+        <img src="image/Certificate (HCL).jpg" alt="HCL Business Analytics Certificate" loading="lazy" />
+        <h4>Business Analytics (GUVI)</h4>
+        <p>Participated in a webinar exploring data-driven business decision making, analytics tools, and workflow insights.</p>
+      </div>
+
+      <div class="achieve-box" onclick="openModal('image/Certificate (HP).png')">
+        <img src="image/Certificate (HP).png" alt="HP LIFE Data Science Certificate" loading="lazy" />
+        <h4>Data Science & Analytics (HP LIFE)</h4>
+        <p>Completed a foundational course covering data analysis concepts, visualization techniques, and problem-solving with data.</p>
+      </div>
+
+      <div class="achieve-box" onclick="openModal('image/Certificate (Skilledu).jpg')">
+        <img src="image/Certificate (Skilledu).jpg" alt="Skilledu Cybersecurity Certificate" loading="lazy" />
+        <h4>Cybersecurity Webinar (Skilledu)</h4>
+        <p>Attended a cybersecurity-focused webinar emphasizing digital safety, cyber threats, and industry best practices</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certificate Modal -->
+  <div class="modal" id="modal">
+    <span class="close" id="certCloseBtn" aria-label="Close certificate modal">&times;</span>
+    <img class="modal-content" id="modal-img" alt="Certificate Preview" />
+  </div>
+
+  <!-- Projects -->
+  <section id="projects" class="projects">
+    <h3><i class="fa-solid fa-code"></i> Projects</h3>
+
+    <div class="projects-grid">
+      <div class="project-card" onclick="openProject('project1')">
+        <img src="./image/Project 1.jpg" alt="TODO List Project" loading="lazy" />
+        <h4>TODO List</h4>
+        <p>Mini project</p>
+      </div>
+
+      <div class="project-card" onclick="openProject('project2')">
+        <img src="./image/Project 2.jpg" alt="Calculator Website Project" loading="lazy" />
+        <h4>NeonGlow Calculator</h4>
+        <p>Flexible UI using JavaScript</p>
+      </div>
+
+      <div class="project-card" onclick="openProject('project3')">
+        <img src="./image/Project 3.png" alt="Login Page Template" loading="lazy" />
+        <h4>Login Page </h4>
+        <p>Login Page Template </p>
+      </div>
+  </section>
+
+  <!-- Project Modal -->
+  <div class="modal" id="projectModal">
+    <span class="close" id="projCloseBtn" aria-label="Close project modal">&times;</span>
+
+    <div class="modal-content project-details">
+      <div class="tabs">
+        <button class="tab-btn active" onclick="switchTab(this,'description')"
+          aria-label="View project description">Description</button>
+      </div>
+      <div id="description" class="tab-content"></div>
+    </div>
+  </div>
+
+  <!-- Skills -->
+  <section id="skills" class="placeholder-section">
+    <div class="summary-content">
+      <h2><i class="fa-solid fa-screwdriver-wrench"></i> Skills</h2>
+
+      <!-- Fresher Skills -->
+      <div class="skills-category">
+        <h3>Fresher Skills</h3>
+        <div class="skills-grid">
+          <div class="skill-box">Problem Solving</div>
+          <div class="skill-box">Team Collaboration</div>
+          <div class="skill-box">Time Management</div>
+          <div class="skill-box">Adaptability</div>
+          <div class="skill-box">Critical Thinking</div>
+          <div class="skill-box">Fast Learner</div>
+        </div>
+      </div>
+
+      <!-- Tools & Technologies -->
+      <div class="skills-category">
+        <h3>Tools & Technologies</h3>
+        <div class="skills-grid">
+          <div class="skill-box"><i class="fab fa-html5"></i> HTML</div>
+          <div class="skill-box"><i class="fab fa-css3-alt"></i> CSS</div>
+          <div class="skill-box"><i class="fab fa-js"></i> JavaScript</div>
+          <div class="skill-box"><i class="fab fa-react"></i> React.js</div>
+          <div class="skill-box"><i class="fas fa-file-excel"></i> Excel</div>
+          <div class="skill-box"><i class="fas fa-file-powerpoint"></i> PowerPoint</div>
+          <div class="skill-box"><i class="fab fa-github"></i> GitHub</div>
+          <div class="skill-box"><i class="fas fa-paint-brush"></i> Canva</div>
+          <div class="skill-box"><i class="fa-brands fa-figma"></i> Figma</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Links -->
+  <section id="links" class="section">
+    <h2 class="section-title"><i class="fa-solid fa-link"></i> Links</h2>
+
+    <!-- Social Icons -->
+    <div class="social-icons">
+      <a href="https://www.linkedin.com/in/sree-vishnu-gr?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+        target="_blank" class="linkedin" aria-label="LinkedIn Profile"><i class="fab fa-linkedin"></i></a>
+      <a href="https://www.instagram.com/.v1.shnu?igsh=MTR1dXB4cnRsbTZuag==" target="_blank" class="instagram"
+        aria-label="Instagram Profile"><i class="fab fa-instagram"></i></a>
+        <a href="mailto:srevishnu7010@gmail.com" target="_blank" class="Email"
+        aria-label="Email"><i class="fas fa-envelope"></i></a>  
+      
+    </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 <strong>template by</strong> Sree Vishnu GR</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+
+</html>

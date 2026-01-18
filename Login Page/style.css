@@ -1,0 +1,121 @@
+/* Base Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Body Styling */
+body {
+    background: linear-gradient(135deg, #3498db, #8e44ad);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Shared Container Styles */
+.container {
+    background: #fff;
+    padding: 30px 25px;
+    width: 350px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* More Compact for Register Page */
+.container.register {
+    padding: 25px 20px;
+    width: 340px;
+}
+
+/* Smooth Fade-in */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+    font-size: 24px;
+}
+
+/* Input Groups */
+.input-group {
+    margin-bottom: 18px;
+    position: relative;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+    color: #444;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px 38px 10px 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 0.3s ease;
+    font-size: 14px;
+}
+
+.input-group input:focus {
+    border-color: #8e44ad;
+}
+
+/* Eye Icon Styling */
+.toggle-password {
+    position: absolute;
+    right: 10px;
+    top: 36px;
+    cursor: pointer;
+    color: #aaa;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.toggle-password:hover {
+    color: #8e44ad;
+}
+
+/* Button Styling */
+button {
+    width: 100%;
+    padding: 11px;
+    background-color: #8e44ad;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #732d91;
+}
+
+/* Switch Text */
+.switch {
+    text-align: center;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.switch a {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.switch a:hover {
+    text-decoration: none;
+}

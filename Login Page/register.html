@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="container register">
+    <h2>Create Account</h2>
+    <form>
+        <div class="input-group">
+            <label for="registerName">Full Name</label>
+            <input type="text" id="registerName" required>
+        </div>
+
+        <div class="input-group">
+            <label for="registerEmail">Email</label>
+            <input type="email" id="registerEmail" required>
+        </div>
+
+        <div class="input-group">
+            <label for="registerPassword">Password</label>
+            <input type="password" id="registerPassword" required>
+            <span class="toggle-password"><i class="fa-solid fa-eye"></i></span>
+        </div>
+
+        <div class="input-group">
+            <label for="confirmPassword">Confirm</label>
+            <input type="password" id="confirmPassword" required>
+            <span class="toggle-password"><i class="fa-solid fa-eye"></i></span>
+        </div>
+
+        <button type="submit">Register</button>
+
+        <div class="switch">
+            Already have an account? <a href="index.html">Login</a>
+        </div>
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
